@@ -59,13 +59,13 @@
 ## 🖥️ Скриншоты
 
 <div align="center">
-  <img src="docs/screenshots/main_window.png" width="700" alt="Главное окно"/>
+  <img src="docs/screenshots/Слайд1.JPG" width="700" alt="Главное окно"/>
   <p><em>Главное окно приложения</em></p>
   
-  <img src="docs/screenshots/bank_reconciliation.png" width="700" alt="Сверка БАНК и ЦОД"/>
+  <img src="docs/screenshots/Слайд2.JPG" width="700" alt="Сверка БАНК и ЦОД"/>
   <p><em>Этапы работы</em></p>
   
-  <img src="docs/screenshots/report_example.png" width="700" alt="Пример отчета"/>
+  <img src="docs/screenshots/Слайд3.JPG" width="700" alt="Пример отчета"/>
   <p><em>Сгенерированный Excel-отчет</em></p>
 </div>
 
