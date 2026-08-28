@@ -63,7 +63,7 @@
   <p><em>Главное окно приложения</em></p>
   
   <img src="docs/screenshots/bank_reconciliation.png" width="700" alt="Сверка БАНК и ЦОД"/>
-  <p><em>Вкладка сверки БАНК и ЦОД</em></p>
+  <p><em>Этапы работы</em></p>
   
   <img src="docs/screenshots/report_example.png" width="700" alt="Пример отчета"/>
   <p><em>Сгенерированный Excel-отчет</em></p>
